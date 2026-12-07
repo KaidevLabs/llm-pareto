@@ -69,15 +69,19 @@ def row(or_id, api=2, page=2, joined=2, unjoined=0, merged=0, entries=2,
 
 
 class TestValidateProviderLayer(unittest.TestCase):
-    def test_zero_api_endpoints_dies(self):
+    def test_zero_api_endpoints_warns_and_passes(self):
+        # #3 (2026-12-07): a model with no endpoints is legitimate upstream
+        # content (announced but not served yet) — logged, not fatal.
         detail = [
             row("a/b", api=0, page=0, joined=0, entries=0, with_stats=0),
             row("c/d"),
         ]
         layer = {"a/b": [], "c/d": [entry(stats=stats())]}
-        with self.assertRaises(SystemExit) as ctx:
+        buf = io.StringIO()
+        with redirect_stdout(buf):
             update.validate_provider_layer(layer, detail)
-        self.assertEqual(ctx.exception.code, 1)
+        self.assertIn("0 API endpoints", buf.getvalue())
+        self.assertIn("a/b", buf.getvalue())
 
     def test_below_half_models_with_stats_dies(self):
         detail = [
@@ -122,14 +126,19 @@ class TestValidateProviderLayer(unittest.TestCase):
         self.assertIn("provider warn", buf.getvalue())
         self.assertIn("3/5", buf.getvalue())
 
-    def test_join_hit_rate_below_90_percent_dies(self):
+    def test_join_hit_rate_below_90_percent_warns_and_passes(self):
+        # #3 (2026-12-07): page-only endpoints (regional page variants the
+        # API no longer lists) are kept — a low hit rate is logged, not fatal.
         detail = [
             row("a/b", page=10, joined=8, unjoined=2, entries=10,
                 with_stats=10)
         ]
         layer = {"a/b": [entry(stats=stats())] * 10}
-        with self.assertRaises(SystemExit):
+        buf = io.StringIO()
+        with redirect_stdout(buf):
             update.validate_provider_layer(layer, detail)
+        self.assertIn("join hit rate", buf.getvalue())
+        self.assertIn("8/10", buf.getvalue())
 
     def test_join_hit_rate_at_90_percent_passes(self):
         detail = [
