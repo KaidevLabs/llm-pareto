@@ -868,8 +868,10 @@ JOIN_HIT_RATE_MIN = 0.90
 
 
 def validate_provider_layer(layer, detail):
-    """D8 bands + structural floors (plan 022). Dies on a violation —
-    before any file is written. detail = the models_detail rows from
+    """D8 bands + structural floors (plan 022; #3 2026-12-07). A missing
+    data point is reported, not fatal: a model with no endpoints and a join
+    hit rate below the floor are logged and the run continues — the site
+    serves the data it has. detail = the models_detail rows from
     build_provider_layer; layer = {or_id: entries}. A percentile series may
     run either way (047 step 01b: throughput now descends); a series that
     turns is the drift this dies on."""
@@ -878,8 +880,12 @@ def validate_provider_layer(layer, detail):
         die("provider: layer is empty (no joined models?)")
     zero_api = [r["or_id"] for r in detail if r["api_endpoints"] == 0]
     if zero_api:
-        die(f"provider: {len(zero_api)} model(s) with 0 API endpoints: "
-            f"{zero_api[:5]}")
+        shown = ", ".join(zero_api[:10])
+        more = f" (+{len(zero_api) - 10} more)" if len(zero_api) > 10 else ""
+        print(
+            f"  provider warn: {len(zero_api)} model(s) with 0 API endpoints "
+            f"(kept, no provider data): {shown}{more}"
+        )
     with_stats = sum(1 for r in detail if r["entries_with_stats"] > 0)
     if with_stats / n < MODELS_WITH_STATS_HARD_MIN:
         die(
@@ -895,9 +901,13 @@ def validate_provider_layer(layer, detail):
     page_total = sum(r["page_endpoints"] for r in detail)
     joined = sum(r["joined"] for r in detail)
     if page_total and joined / page_total < JOIN_HIT_RATE_MIN:
-        die(
-            f"provider: join hit rate {joined}/{page_total} "
-            f"({100 * joined / page_total:.0f}%) below {JOIN_HIT_RATE_MIN:.0%}"
+        # #3 (2026-12-07): page-only endpoints are the model page's regional
+        # variants (e.g. google-vertex/us) the endpoints API no longer lists;
+        # they are kept as entries with stats, so a low hit rate is logged.
+        print(
+            f"  provider warn: join hit rate {joined}/{page_total} "
+            f"({100 * joined / page_total:.0f}%) below {JOIN_HIT_RATE_MIN:.0%} "
+            f"(page-only endpoints kept)"
         )
     for or_id in sorted(layer):
         for e in layer[or_id]:
@@ -1891,6 +1901,24 @@ def main():
             "joined_page_endpoints": provider_rep["joined"],
             "page_endpoints_unjoined": provider_rep["page_unjoined"],
             "duplicates_merged": provider_rep["duplicates_merged"],
+            # logged no-data points (#3, 2026-12-07): models with no
+            # endpoints and the page-only endpoints that did not join —
+            # persisted here so the drift can be reviewed later
+            "no_api_endpoints": sorted(
+                r["or_id"]
+                for r in provider_rep["models_detail"]
+                if r["api_endpoints"] == 0
+            ),
+            "page_only_endpoints": provider_rep["join_misses"],
+            "join_hit_rate": (
+                round(
+                    provider_rep["joined"]
+                    / (provider_rep["joined"] + provider_rep["page_unjoined"]),
+                    4,
+                )
+                if (provider_rep["joined"] + provider_rep["page_unjoined"])
+                else None
+            ),
         },
         "schema": schema_block,
     }
