@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T14:07:11Z",
+ "fetched_at": "2026-12-08T08:26:00Z",
  "sources": {
   "arena": {
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -12,16 +12,16 @@
   },
   "openrouter": {
    "url": "https://openrouter.ai/api/v1/models",
-   "models": 348
+   "models": 353
   }
  },
  "join": {
-  "combined": 150,
-  "unmatched_arena": 229,
-  "unmatched_openrouter": 198,
+  "combined": 149,
+  "unmatched_arena": 230,
+  "unmatched_openrouter": 204,
   "by_method": {
    "exact": 148,
-   "prefix-variant": 11,
+   "prefix-variant": 10,
    "prefix-base": 30,
    "override": 1,
    "fuzzy": 8
@@ -89,14 +89,14 @@
    "endpoints_api": "https://openrouter.ai/api/v1/models/{or_id}/endpoints",
    "model_page": "https://openrouter.ai/{or_id}"
   },
-  "models": 150,
-  "endpoints": 899,
+  "models": 149,
+  "endpoints": 876,
   "stats": {
-   "models_with_stats": 148,
-   "endpoints_with_stats": 849
+   "models_with_stats": 147,
+   "endpoints_with_stats": 817
   },
-  "joined_page_endpoints": 861,
-  "page_endpoints_unjoined": 109,
+  "joined_page_endpoints": 836,
+  "page_endpoints_unjoined": 111,
   "duplicates_merged": 0,
   "no_api_endpoints": [
    "google/gemini-2.5-pro-preview",
@@ -189,6 +189,8 @@
    "openai/gpt-6.2-astra: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "openai/gpt-6.2-astra: Azure (azure/eu)",
    "openai/gpt-5.4-mini: Azure (azure/us)",
+   "x-ai/grok-4.7: Google (google-vertex/global)",
+   "x-ai/grok-4.7: Google (google-vertex/us)",
    "openai/gpt-6-sol: Azure (azure/us)",
    "openai/gpt-6-sol: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "openai/gpt-6-sol: Azure (azure/eu)",
@@ -213,7 +215,7 @@
    "meta-llama/llama-3.3-70b-instruct: Google (google-vertex)",
    "mistralai/ministral-8b-2512: Mistral (mistral/eu)"
   ],
-  "join_hit_rate": 0.8876
+  "join_hit_rate": 0.8828
  },
  "schema": {
   "arena_rows": [

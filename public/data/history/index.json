@@ -1014,5 +1014,13 @@
   "unmatched_arena": 229,
   "unmatched_openrouter": 198,
   "speed": true
+ },
+ {
+  "ts": "2026-12-08T08:26:00Z",
+  "file": "20261208T082600Z.json",
+  "combined": 149,
+  "unmatched_arena": 230,
+  "unmatched_openrouter": 204,
+  "speed": true
  }
 ]

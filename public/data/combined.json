@@ -657,8 +657,8 @@
  {
   "or_id": "z-ai/glm-5.3-flash",
   "or_name": "Z.ai: GLM 5.3 Flash",
-  "price_in_per_m": 0.0356,
-  "price_out_per_m": 0.0815,
+  "price_in_per_m": 0.0399,
+  "price_out_per_m": 0.0784,
   "vision": true,
   "context_length": 1048576,
   "arena_rank": 32,
@@ -962,8 +962,8 @@
  {
   "or_id": "openai/gpt-5.6-sol",
   "or_name": "OpenAI: GPT-5.6 Sol",
-  "price_in_per_m": 5.0,
-  "price_out_per_m": 30.0,
+  "price_in_per_m": 5.5,
+  "price_out_per_m": 33.0,
   "vision": true,
   "context_length": 1050000,
   "arena_rank": 48,
@@ -1037,8 +1037,8 @@
  {
   "or_id": "deepseek/deepseek-v4-pro",
   "or_name": "DeepSeek: DeepSeek V4 Pro 0423",
-  "price_in_per_m": 0.8688,
-  "price_out_per_m": 1.5217,
+  "price_in_per_m": 0.89,
+  "price_out_per_m": 1.5069,
   "vision": false,
   "context_length": 1048576,
   "arena_rank": 53,
@@ -1665,31 +1665,6 @@
   "arena_price_in_per_m": null,
   "arena_price_out_per_m": null,
   "match_method": "exact",
-  "match_ratio": null
- },
- {
-  "or_id": "google/gemma-4-26b-a4b-it",
-  "or_name": "Google: Gemma 4 26B A4B ",
-  "price_in_per_m": 0.09,
-  "price_out_per_m": 0.27,
-  "vision": true,
-  "context_length": 262144,
-  "arena_rank": 94,
-  "arena_elo": 1434.1781138617516,
-  "arena_elo_upper": 1441.6137221278173,
-  "arena_elo_lower": 1426.742505595686,
-  "arena_votes": 6060,
-  "arena_org": "Google",
-  "arena_license": "Apache 2.0",
-  "arena_model": "gemma-4-26b-a4b",
-  "arena_variants": [
-   "gemma-4-26b-a4b"
-  ],
-  "arena_context_length": null,
-  "arena_model_url": null,
-  "arena_price_in_per_m": null,
-  "arena_price_out_per_m": null,
-  "match_method": "prefix-variant",
   "match_ratio": null
  },
  {
@@ -3019,8 +2994,8 @@
  {
   "or_id": "thinkingmachines/inkling-2-mini",
   "or_name": "Thinking Machines: Inkling 2 Mini",
-  "price_in_per_m": 0.06,
-  "price_out_per_m": 0.24,
+  "price_in_per_m": 0.02475,
+  "price_out_per_m": 0.099,
   "vision": true,
   "context_length": 1048576,
   "arena_rank": 220,
