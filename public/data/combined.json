@@ -657,8 +657,8 @@
  {
   "or_id": "z-ai/glm-5.3-flash",
   "or_name": "Z.ai: GLM 5.3 Flash",
-  "price_in_per_m": 0.0399,
-  "price_out_per_m": 0.0784,
+  "price_in_per_m": 0.042,
+  "price_out_per_m": 0.184,
   "vision": true,
   "context_length": 1048576,
   "arena_rank": 32,
@@ -811,7 +811,7 @@
  {
   "or_id": "deepseek/deepseek-v4.1-flash",
   "or_name": "DeepSeek: DeepSeek V4.1 Flash",
-  "price_in_per_m": 0.0503,
+  "price_in_per_m": 0.12,
   "price_out_per_m": 0.48,
   "vision": true,
   "context_length": 1048576,
@@ -1012,8 +1012,8 @@
  {
   "or_id": "qwen/qwen3.7-plus",
   "or_name": "Qwen: Qwen3.7 Plus",
-  "price_in_per_m": 0.32,
-  "price_out_per_m": 1.28,
+  "price_in_per_m": 0.2208,
+  "price_out_per_m": 0.8808,
   "vision": true,
   "context_length": 1000000,
   "arena_rank": 50,
@@ -1337,31 +1337,6 @@
   "arena_price_in_per_m": null,
   "arena_price_out_per_m": null,
   "match_method": "exact",
-  "match_ratio": null
- },
- {
-  "or_id": "google/gemma-4-31b-it",
-  "or_name": "Google: Gemma 4 31B",
-  "price_in_per_m": 0.2,
-  "price_out_per_m": 0.4,
-  "vision": true,
-  "context_length": 262144,
-  "arena_rank": 74,
-  "arena_elo": 1442.8964006543702,
-  "arena_elo_upper": 1450.3060257599818,
-  "arena_elo_lower": 1435.486775548759,
-  "arena_votes": 6118,
-  "arena_org": "Google",
-  "arena_license": "Apache 2.0",
-  "arena_model": "gemma-4-31b",
-  "arena_variants": [
-   "gemma-4-31b"
-  ],
-  "arena_context_length": null,
-  "arena_model_url": null,
-  "arena_price_in_per_m": null,
-  "arena_price_out_per_m": null,
-  "match_method": "prefix-variant",
   "match_ratio": null
  },
  {
@@ -2034,8 +2009,8 @@
  {
   "or_id": "qwen/qwen3-235b-a22b-2507",
   "or_name": "Qwen: Qwen3 235B A22B Instruct 2507",
-  "price_in_per_m": 0.14,
-  "price_out_per_m": 0.8,
+  "price_in_per_m": 0.09,
+  "price_out_per_m": 0.55,
   "vision": false,
   "context_length": 262144,
   "arena_rank": 126,
@@ -2994,8 +2969,8 @@
  {
   "or_id": "thinkingmachines/inkling-2-mini",
   "or_name": "Thinking Machines: Inkling 2 Mini",
-  "price_in_per_m": 0.02475,
-  "price_out_per_m": 0.099,
+  "price_in_per_m": 0.06,
+  "price_out_per_m": 0.24,
   "vision": true,
   "context_length": 1048576,
   "arena_rank": 220,
