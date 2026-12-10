@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T08:30:19Z",
+ "fetched_at": "2026-12-10T08:31:31Z",
  "sources": {
   "arena": {
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -12,13 +12,13 @@
   },
   "openrouter": {
    "url": "https://openrouter.ai/api/v1/models",
-   "models": 358
+   "models": 356
   }
  },
  "join": {
   "combined": 148,
   "unmatched_arena": 231,
-  "unmatched_openrouter": 210,
+  "unmatched_openrouter": 208,
   "by_method": {
    "exact": 148,
    "prefix-variant": 9,
@@ -29,10 +29,8 @@
   "variants_collapsed": 34,
   "collisions": [
    "lfm-3-1-7b: liquid/lfm-3-1.7b vs liquid/lfm-3-1.7b:free",
-   "particle-1: particle-ai/particle-1 vs particle-ai/particle-1:free",
    "nemotron-3-5-super-vl: nvidia/nemotron-3.5-super-vl vs nvidia/nemotron-3.5-super-vl:free",
    "deepseek-v4-1-flash: deepseek/deepseek-v4.1-flash-1017 vs deepseek/deepseek-v4.1-flash",
-   "hy4: tencent/hy4 vs tencent/hy4-preview",
    "nemotron-3-5-lightning: nvidia/nemotron-3.5-lightning vs nvidia/nemotron-3.5-lightning:free",
    "nemotron-3-ultra-550b-a55b: nvidia/nemotron-3-ultra-550b-a55b vs nvidia/nemotron-3-ultra-550b-a55b:free",
    "deepseek-v4-pro: deepseek/deepseek-v4-pro-0813 vs deepseek/deepseek-v4-pro",
@@ -90,12 +88,12 @@
    "model_page": "https://openrouter.ai/{or_id}"
   },
   "models": 148,
-  "endpoints": 857,
+  "endpoints": 863,
   "stats": {
-   "models_with_stats": 145,
-   "endpoints_with_stats": 793
+   "models_with_stats": 146,
+   "endpoints_with_stats": 804
   },
-  "joined_page_endpoints": 818,
+  "joined_page_endpoints": 824,
   "page_endpoints_unjoined": 111,
   "duplicates_merged": 0,
   "no_api_endpoints": [
@@ -215,7 +213,7 @@
    "meta-llama/llama-3.3-70b-instruct: Google (google-vertex)",
    "mistralai/ministral-8b-2512: Mistral (mistral/eu)"
   ],
-  "join_hit_rate": 0.8805
+  "join_hit_rate": 0.8813
  },
  "schema": {
   "arena_rows": [
