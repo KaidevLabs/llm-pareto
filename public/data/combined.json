@@ -1037,8 +1037,8 @@
  {
   "or_id": "deepseek/deepseek-v4-pro",
   "or_name": "DeepSeek: DeepSeek V4 Pro 0423",
-  "price_in_per_m": 0.89,
-  "price_out_per_m": 1.578,
+  "price_in_per_m": 0.338174,
+  "price_out_per_m": 1.5227,
   "vision": false,
   "context_length": 1048576,
   "arena_rank": 53,
@@ -1416,32 +1416,6 @@
   "match_ratio": null
  },
  {
-  "or_id": "tencent/hy3",
-  "or_name": "Tencent: Hy3",
-  "price_in_per_m": 0.132,
-  "price_out_per_m": 0.528,
-  "vision": false,
-  "context_length": 262144,
-  "arena_rank": 80,
-  "arena_elo": 1440.249691881732,
-  "arena_elo_upper": 1445.703512027162,
-  "arena_elo_lower": 1434.7958717363017,
-  "arena_votes": 16292,
-  "arena_org": "Tencent",
-  "arena_license": "Apache 2.0",
-  "arena_model": "hy3",
-  "arena_variants": [
-   "hy3",
-   "hy3-preview"
-  ],
-  "arena_context_length": null,
-  "arena_model_url": null,
-  "arena_price_in_per_m": null,
-  "arena_price_out_per_m": null,
-  "match_method": "exact",
-  "match_ratio": null
- },
- {
   "or_id": "z-ai/glm-4.6",
   "or_name": "Z.ai: GLM 4.6",
   "price_in_per_m": 0.5,
@@ -1545,8 +1519,8 @@
  {
   "or_id": "qwen/qwen3.5-397b-a17b",
   "or_name": "Qwen: Qwen3.5 397B A17B",
-  "price_in_per_m": 0.5,
-  "price_out_per_m": 3.6,
+  "price_in_per_m": 0.45,
+  "price_out_per_m": 3.0,
   "vision": true,
   "context_length": 262144,
   "arena_rank": 86,
@@ -2062,7 +2036,7 @@
  {
   "or_id": "qwen/qwen3-next-80b-a3b-instruct",
   "or_name": "Qwen: Qwen3 Next 80B A3B Instruct",
-  "price_in_per_m": 0.1,
+  "price_in_per_m": 0.09,
   "price_out_per_m": 1.1,
   "vision": false,
   "context_length": 262144,
