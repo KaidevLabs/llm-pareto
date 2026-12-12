@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T08:29:17Z",
+ "fetched_at": "2026-12-12T08:27:51Z",
  "sources": {
   "arena": {
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -12,21 +12,21 @@
   },
   "openrouter": {
    "url": "https://openrouter.ai/api/v1/models",
-   "models": 355
+   "models": 352
   }
  },
  "join": {
-  "combined": 147,
-  "unmatched_arena": 233,
-  "unmatched_openrouter": 208,
+  "combined": 146,
+  "unmatched_arena": 236,
+  "unmatched_openrouter": 206,
   "by_method": {
-   "exact": 146,
+   "exact": 145,
    "prefix-variant": 9,
-   "prefix-base": 30,
+   "prefix-base": 28,
    "override": 1,
    "fuzzy": 8
   },
-  "variants_collapsed": 33,
+  "variants_collapsed": 32,
   "collisions": [
    "lfm-3-1-7b: liquid/lfm-3-1.7b vs liquid/lfm-3-1.7b:free",
    "nemotron-3-5-super-vl: nvidia/nemotron-3.5-super-vl vs nvidia/nemotron-3.5-super-vl:free",
@@ -87,14 +87,14 @@
    "endpoints_api": "https://openrouter.ai/api/v1/models/{or_id}/endpoints",
    "model_page": "https://openrouter.ai/{or_id}"
   },
-  "models": 147,
-  "endpoints": 868,
+  "models": 146,
+  "endpoints": 862,
   "stats": {
-   "models_with_stats": 143,
-   "endpoints_with_stats": 803
+   "models_with_stats": 144,
+   "endpoints_with_stats": 791
   },
-  "joined_page_endpoints": 830,
-  "page_endpoints_unjoined": 110,
+  "joined_page_endpoints": 825,
+  "page_endpoints_unjoined": 109,
   "duplicates_merged": 0,
   "no_api_endpoints": [
    "google/gemini-2.5-pro-preview",
@@ -186,7 +186,6 @@
    "openai/gpt-6.2-astra: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "openai/gpt-6.2-astra: Azure (azure/eu)",
    "openai/gpt-5.4-mini: Azure (azure/us)",
-   "x-ai/grok-4.7: Google (google-vertex/global)",
    "x-ai/grok-4.7: Google (google-vertex/us)",
    "openai/gpt-6-sol: Azure (azure/us)",
    "openai/gpt-6-sol: Amazon Bedrock (amazon-bedrock/us-east-1)",
@@ -212,7 +211,7 @@
    "meta-llama/llama-3.3-70b-instruct: Google (google-vertex)",
    "mistralai/ministral-8b-2512: Mistral (mistral/eu)"
   ],
-  "join_hit_rate": 0.883
+  "join_hit_rate": 0.8833
  },
  "schema": {
   "arena_rows": [
