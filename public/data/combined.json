@@ -836,8 +836,8 @@
  {
   "or_id": "z-ai/glm-5.1",
   "or_name": "Z.ai: GLM 5.1",
-  "price_in_per_m": 0.9394,
-  "price_out_per_m": 2.9524,
+  "price_in_per_m": 1.4,
+  "price_out_per_m": 4.4,
   "vision": false,
   "context_length": 204800,
   "arena_rank": 43,
@@ -887,7 +887,7 @@
  {
   "or_id": "moonshotai/kimi-k3.1-pro",
   "or_name": "MoonshotAI: Kimi K3.1 Pro",
-  "price_in_per_m": 0.253,
+  "price_in_per_m": 0.21,
   "price_out_per_m": 8.1,
   "vision": true,
   "context_length": 1048576,
@@ -1012,8 +1012,8 @@
  {
   "or_id": "qwen/qwen3.7-plus",
   "or_name": "Qwen: Qwen3.7 Plus",
-  "price_in_per_m": 0.2208,
-  "price_out_per_m": 0.8808,
+  "price_in_per_m": 0.32,
+  "price_out_per_m": 1.28,
   "vision": true,
   "context_length": 1000000,
   "arena_rank": 50,
@@ -1037,7 +1037,7 @@
  {
   "or_id": "deepseek/deepseek-v4-pro",
   "or_name": "DeepSeek: DeepSeek V4 Pro 0423",
-  "price_in_per_m": 0.89,
+  "price_in_per_m": 0.888188,
   "price_out_per_m": 1.5069,
   "vision": false,
   "context_length": 1048576,
@@ -1494,8 +1494,8 @@
  {
   "or_id": "qwen/qwen3.8-27b",
   "or_name": "Qwen: Qwen3.8 27B",
-  "price_in_per_m": 0.06,
-  "price_out_per_m": 1.96,
+  "price_in_per_m": 0.45,
+  "price_out_per_m": 3.0,
   "vision": true,
   "context_length": 1024000,
   "arena_rank": 85,
@@ -1519,8 +1519,8 @@
  {
   "or_id": "qwen/qwen3.5-397b-a17b",
   "or_name": "Qwen: Qwen3.5 397B A17B",
-  "price_in_per_m": 0.45,
-  "price_out_per_m": 3.0,
+  "price_in_per_m": 0.6,
+  "price_out_per_m": 3.6,
   "vision": true,
   "context_length": 262144,
   "arena_rank": 86,
@@ -1569,8 +1569,8 @@
  {
   "or_id": "z-ai/glm-4.7",
   "or_name": "Z.ai: GLM 4.7",
-  "price_in_per_m": 0.4,
-  "price_out_per_m": 1.75,
+  "price_in_per_m": 0.6,
+  "price_out_per_m": 2.2,
   "vision": false,
   "context_length": 202752,
   "arena_rank": 91,
@@ -1853,7 +1853,7 @@
  {
   "or_id": "reflection/beam-1.0-501b-a23b",
   "or_name": "Reflection: Beam 1.0 501B A23B",
-  "price_in_per_m": 0.3,
+  "price_in_per_m": 0.25,
   "price_out_per_m": 1.0,
   "vision": false,
   "context_length": 1048576,
@@ -2514,8 +2514,8 @@
  {
   "or_id": "meta/muse-glimmer-30b",
   "or_name": "Meta: Muse Glimmer 30B",
-  "price_in_per_m": 0.3,
-  "price_out_per_m": 1.2,
+  "price_in_per_m": 0.13,
+  "price_out_per_m": 0.9,
   "vision": true,
   "context_length": 131072,
   "arena_rank": 177,
@@ -2916,8 +2916,8 @@
  {
   "or_id": "thinkingmachines/inkling-2-mini",
   "or_name": "Thinking Machines: Inkling 2 Mini",
-  "price_in_per_m": 0.06,
-  "price_out_per_m": 0.24,
+  "price_in_per_m": 0.075,
+  "price_out_per_m": 0.3,
   "vision": true,
   "context_length": 1048576,
   "arena_rank": 220,
