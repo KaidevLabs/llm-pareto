@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T08:32:21Z",
+ "fetched_at": "2026-12-15T08:31:17Z",
  "sources": {
   "arena": {
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -12,13 +12,13 @@
   },
   "openrouter": {
    "url": "https://openrouter.ai/api/v1/models",
-   "models": 352
+   "models": 354
   }
  },
  "join": {
   "combined": 146,
   "unmatched_arena": 236,
-  "unmatched_openrouter": 206,
+  "unmatched_openrouter": 208,
   "by_method": {
    "exact": 145,
    "prefix-variant": 9,
@@ -29,8 +29,10 @@
   "variants_collapsed": 32,
   "collisions": [
    "lfm-3-1-7b: liquid/lfm-3-1.7b vs liquid/lfm-3-1.7b:free",
+   "deepseek-v4-1-flash: deepseek/deepseek-v4.1-flash-1214 vs deepseek/deepseek-v4.1-flash-1017",
    "nemotron-3-5-super-vl: nvidia/nemotron-3.5-super-vl vs nvidia/nemotron-3.5-super-vl:free",
-   "deepseek-v4-1-flash: deepseek/deepseek-v4.1-flash-1017 vs deepseek/deepseek-v4.1-flash",
+   "deepseek-v4-1-flash: deepseek/deepseek-v4.1-flash-1214 vs deepseek/deepseek-v4.1-flash",
+   "glm-5-3: z-ai/glm-5.3 vs z-ai/glm-5.3:free",
    "nemotron-3-5-lightning: nvidia/nemotron-3.5-lightning vs nvidia/nemotron-3.5-lightning:free",
    "nemotron-3-ultra-550b-a55b: nvidia/nemotron-3-ultra-550b-a55b vs nvidia/nemotron-3-ultra-550b-a55b:free",
    "deepseek-v4-pro: deepseek/deepseek-v4-pro-0813 vs deepseek/deepseek-v4-pro",
@@ -91,7 +93,7 @@
   "endpoints": 866,
   "stats": {
    "models_with_stats": 144,
-   "endpoints_with_stats": 793
+   "endpoints_with_stats": 788
   },
   "joined_page_endpoints": 828,
   "page_endpoints_unjoined": 109,
