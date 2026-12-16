@@ -1,32 +1,32 @@
 {
- "fetched_at": "2026-12-15T08:31:17Z",
+ "fetched_at": "2026-12-16T08:25:51Z",
  "sources": {
   "arena": {
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "dataset": "lmarena-ai/leaderboard-dataset",
    "config": "text",
    "split": "latest",
-   "entries": 427,
-   "publish_date": "2026-11-22",
-   "ratings_as_of": "2026-11-22"
+   "entries": 430,
+   "publish_date": "2026-12-15",
+   "ratings_as_of": "2026-12-15"
   },
   "openrouter": {
    "url": "https://openrouter.ai/api/v1/models",
-   "models": 354
+   "models": 357
   }
  },
  "join": {
-  "combined": 146,
+  "combined": 148,
   "unmatched_arena": 236,
-  "unmatched_openrouter": 208,
+  "unmatched_openrouter": 209,
   "by_method": {
-   "exact": 145,
+   "exact": 148,
    "prefix-variant": 9,
    "prefix-base": 28,
    "override": 1,
    "fuzzy": 8
   },
-  "variants_collapsed": 32,
+  "variants_collapsed": 33,
   "collisions": [
    "lfm-3-1-7b: liquid/lfm-3-1.7b vs liquid/lfm-3-1.7b:free",
    "deepseek-v4-1-flash: deepseek/deepseek-v4.1-flash-1214 vs deepseek/deepseek-v4.1-flash-1017",
@@ -89,20 +89,21 @@
    "endpoints_api": "https://openrouter.ai/api/v1/models/{or_id}/endpoints",
    "model_page": "https://openrouter.ai/{or_id}"
   },
-  "models": 146,
-  "endpoints": 866,
+  "models": 148,
+  "endpoints": 837,
   "stats": {
-   "models_with_stats": 144,
-   "endpoints_with_stats": 788
+   "models_with_stats": 146,
+   "endpoints_with_stats": 777
   },
-  "joined_page_endpoints": 828,
-  "page_endpoints_unjoined": 109,
+  "joined_page_endpoints": 800,
+  "page_endpoints_unjoined": 110,
   "duplicates_merged": 0,
   "no_api_endpoints": [
    "google/gemini-2.5-pro-preview",
    "openai/gpt-5.2-chat"
   ],
   "page_only_endpoints": [
+   "openai/gpt-6.3-astra: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "google/gemini-4-carbon: Google (google-vertex/eu)",
    "google/gemini-4-carbon: Google (google-vertex/us)",
    "google/gemini-4-argon: Google (google-vertex/us)",
@@ -114,12 +115,12 @@
    "anthropic/claude-opus-5.5: Google (google-vertex/europe)",
    "anthropic/claude-fable-5.1: Amazon Bedrock (amazon-bedrock)",
    "anthropic/claude-fable-5.1: Google (google-vertex/us)",
+   "google/gemini-4-hydrogen: Google (google-vertex/eu)",
+   "google/gemini-4-hydrogen: Google (google-vertex/us)",
    "anthropic/claude-opus-5: Azure (azure/us)",
    "anthropic/claude-opus-5: Google (google-vertex/us)",
    "anthropic/claude-opus-5: Google (google-vertex/europe)",
    "anthropic/claude-opus-5: Amazon Bedrock (amazon-bedrock/us-east-1)",
-   "google/gemini-4-hydrogen: Google (google-vertex/eu)",
-   "google/gemini-4-hydrogen: Google (google-vertex/us)",
    "anthropic/claude-opus-4.6: Google (google-vertex/europe)",
    "google/gemini-3.8-flash: Google (google-vertex/us)",
    "anthropic/claude-fable-5: Amazon Bedrock (amazon-bedrock)",
@@ -130,8 +131,8 @@
    "anthropic/claude-opus-4.7: Google (google-vertex/europe)",
    "google/gemini-3.7-flash: Google (google-vertex/us)",
    "google/gemini-3.5-flash: Google (google-vertex/us)",
-   "google/gemini-3.6-flash: Google (google-vertex/us)",
    "anthropic/claude-fable-5.2: Amazon Bedrock (amazon-bedrock)",
+   "google/gemini-3.6-flash: Google (google-vertex/us)",
    "openai/gpt-5.5: Azure (azure/us)",
    "openai/gpt-5.5: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "openai/gpt-5.5: Azure (azure/eu)",
@@ -158,13 +159,13 @@
    "openai/gpt-6.1-sol: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "openai/gpt-6.1-sol: Azure (azure/us)",
    "openai/gpt-6.1-sol: Azure (azure/eu)",
+   "openai/gpt-6-astra: Amazon Bedrock (amazon-bedrock/us-west-2)",
+   "openai/gpt-6-astra: Azure (azure/us)",
    "anthropic/claude-sonnet-5: Amazon Bedrock (amazon-bedrock/eu-west-1)",
    "anthropic/claude-sonnet-5: Azure (azure/us)",
    "anthropic/claude-sonnet-5: Google (google-vertex/us)",
    "anthropic/claude-sonnet-5: Google (google-vertex/europe)",
    "anthropic/claude-sonnet-5: Amazon Bedrock (amazon-bedrock/us-east-1)",
-   "openai/gpt-6-astra: Amazon Bedrock (amazon-bedrock/us-west-2)",
-   "openai/gpt-6-astra: Azure (azure/us)",
    "openai/gpt-5.2-chat: Azure (azure)",
    "google/gemini-3.5-flash-lite: Google (google-vertex/eu)",
    "google/gemini-3.5-flash-lite: Google (google-vertex/us)",
@@ -183,11 +184,11 @@
    "openai/gpt-6.2-sol: Azure (azure/us)",
    "openai/gpt-6.2-sol: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "openai/gpt-6.2-sol: Azure (azure/eu)",
+   "openai/gpt-5.4-mini: Azure (azure/us)",
    "openai/gpt-6.2-astra: Google (google-vertex/us)",
    "openai/gpt-6.2-astra: Azure (azure/us)",
    "openai/gpt-6.2-astra: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "openai/gpt-6.2-astra: Azure (azure/eu)",
-   "openai/gpt-5.4-mini: Azure (azure/us)",
    "x-ai/grok-4.7: Google (google-vertex/us)",
    "openai/gpt-6-sol: Azure (azure/us)",
    "openai/gpt-6-sol: Amazon Bedrock (amazon-bedrock/us-east-1)",
@@ -213,7 +214,7 @@
    "meta-llama/llama-3.3-70b-instruct: Google (google-vertex)",
    "mistralai/ministral-8b-2512: Mistral (mistral/eu)"
   ],
-  "join_hit_rate": 0.8837
+  "join_hit_rate": 0.8791
  },
  "schema": {
   "arena_rows": [

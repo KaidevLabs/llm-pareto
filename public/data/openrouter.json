@@ -1,10 +1,46 @@
 [
  {
+  "id": "google/lyria-4",
+  "name": "Google: Lyria 4",
+  "org": "google",
+  "price_in_per_m": 0.0,
+  "price_out_per_m": 0.0,
+  "vision": false,
+  "context_length": 1048576
+ },
+ {
+  "id": "juice/juice-1",
+  "name": "MagicPath: Juice 1",
+  "org": "juice",
+  "price_in_per_m": 4.0,
+  "price_out_per_m": 22.0,
+  "vision": true,
+  "context_length": 32000
+ },
+ {
+  "id": "qwen/qwen3.8-flash-next",
+  "name": "Qwen: Qwen3.8 Flash Next",
+  "org": "qwen",
+  "price_in_per_m": 0.15,
+  "price_out_per_m": 0.5,
+  "vision": true,
+  "context_length": 262144
+ },
+ {
+  "id": "scaledown/toolcall-fast:free",
+  "name": "ScaleDown: Toolcall Fast (free)",
+  "org": "scaledown",
+  "price_in_per_m": 0.0,
+  "price_out_per_m": 0.0,
+  "vision": false,
+  "context_length": 100000
+ },
+ {
   "id": "deepseek/deepseek-v4.1-flash-1214",
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "org": "deepseek",
-  "price_in_per_m": 0.018,
-  "price_out_per_m": 0.2,
+  "price_in_per_m": 0.3,
+  "price_out_per_m": 1.2,
   "vision": true,
   "context_length": 1048576
  },
@@ -27,11 +63,11 @@
   "context_length": 131072
  },
  {
-  "id": "meta/muse-ember-1.1:free",
-  "name": "Meta: Muse Ember 1.1 (free)",
+  "id": "meta/muse-ember-1.1",
+  "name": "Meta: Muse Ember 1.1",
   "org": "meta",
-  "price_in_per_m": 0.0,
-  "price_out_per_m": 0.0,
+  "price_in_per_m": 0.07,
+  "price_out_per_m": 0.35,
   "vision": true,
   "context_length": 1048576
  },
@@ -138,8 +174,8 @@
   "id": "upstage/solar-mini-4-5",
   "name": "Upstage: Solar Mini 4.5",
   "org": "upstage",
-  "price_in_per_m": 0.01,
-  "price_out_per_m": 0.04,
+  "price_in_per_m": 0.03,
+  "price_out_per_m": 0.12,
   "vision": false,
   "context_length": 524288
  },
@@ -309,8 +345,8 @@
   "id": "thinkingmachines/inkling-2-small",
   "name": "Thinking Machines: Inkling 2 Small",
   "org": "thinkingmachines",
-  "price_in_per_m": 0.3,
-  "price_out_per_m": 1.0,
+  "price_in_per_m": 0.15,
+  "price_out_per_m": 0.5,
   "vision": true,
   "context_length": 1048576
  },
@@ -498,8 +534,8 @@
   "id": "deepseek/deepseek-v4.1-flash-1017",
   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "org": "deepseek",
-  "price_in_per_m": 0.036,
-  "price_out_per_m": 0.5,
+  "price_in_per_m": 0.045,
+  "price_out_per_m": 0.25,
   "vision": true,
   "context_length": 1048576
  },
@@ -882,15 +918,6 @@
   "context_length": 1000000
  },
  {
-  "id": "inclusionai/ling-3.0-flash-vl",
-  "name": "inclusionAI: Ling 3.0 Flash VL",
-  "org": "inclusionai",
-  "price_in_per_m": 0.06,
-  "price_out_per_m": 0.18,
-  "vision": true,
-  "context_length": 131072
- },
- {
   "id": "deepseek/deepseek-v4.1-flash",
   "name": "DeepSeek: DeepSeek V4.1 Flash",
   "org": "deepseek",
@@ -984,8 +1011,8 @@
   "id": "z-ai/glm-5.3-flash",
   "name": "Z.ai: GLM 5.3 Flash",
   "org": "z-ai",
-  "price_in_per_m": 0.042,
-  "price_out_per_m": 0.184,
+  "price_in_per_m": 0.074,
+  "price_out_per_m": 0.24,
   "vision": true,
   "context_length": 1048576
  },
@@ -1110,8 +1137,8 @@
   "id": "deepseek/deepseek-v4-pro-0813",
   "name": "DeepSeek: DeepSeek V4 Pro 0813",
   "org": "deepseek",
-  "price_in_per_m": 0.55,
-  "price_out_per_m": 2.0,
+  "price_in_per_m": 1.32,
+  "price_out_per_m": 3.96,
   "vision": false,
   "context_length": 1048576
  },
@@ -1425,8 +1452,8 @@
   "id": "nvidia/nemotron-3-ultra-550b-a55b",
   "name": "NVIDIA: Nemotron 3 Ultra",
   "org": "nvidia",
-  "price_in_per_m": 0.3,
-  "price_out_per_m": 1.2,
+  "price_in_per_m": 0.5,
+  "price_out_per_m": 2.2,
   "vision": false,
   "context_length": 262144
  },
@@ -1614,8 +1641,8 @@
   "id": "deepseek/deepseek-v4-pro",
   "name": "DeepSeek: DeepSeek V4 Pro 0423",
   "org": "deepseek",
-  "price_in_per_m": 0.888188,
-  "price_out_per_m": 1.5075,
+  "price_in_per_m": 0.559502,
+  "price_out_per_m": 1.5533,
   "vision": false,
   "context_length": 1048576
  },
@@ -1911,7 +1938,7 @@
   "id": "qwen/qwen3.5-35b-a3b",
   "name": "Qwen: Qwen3.5-35B-A3B",
   "org": "qwen",
-  "price_in_per_m": 0.14,
+  "price_in_per_m": 0.15,
   "price_out_per_m": 1.0,
   "vision": true,
   "context_length": 262144
@@ -2109,8 +2136,8 @@
   "id": "z-ai/glm-4.7",
   "name": "Z.ai: GLM 4.7",
   "org": "z-ai",
-  "price_in_per_m": 0.6,
-  "price_out_per_m": 2.2,
+  "price_in_per_m": 0.4,
+  "price_out_per_m": 1.75,
   "vision": false,
   "context_length": 202752
  },
@@ -2892,8 +2919,8 @@
   "id": "deepseek/deepseek-chat",
   "name": "DeepSeek: DeepSeek V3",
   "org": "deepseek",
-  "price_in_per_m": 0.32,
-  "price_out_per_m": 0.89,
+  "price_in_per_m": 0.2574,
+  "price_out_per_m": 1.0287,
   "vision": false,
   "context_length": 163840
  },
