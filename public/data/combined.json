@@ -912,7 +912,7 @@
  {
   "or_id": "moonshotai/kimi-k3.1-pro",
   "or_name": "MoonshotAI: Kimi K3.1 Pro",
-  "price_in_per_m": 0.21,
+  "price_in_per_m": 0.207,
   "price_out_per_m": 8.1,
   "vision": true,
   "context_length": 1048576,
@@ -1062,8 +1062,8 @@
  {
   "or_id": "deepseek/deepseek-v4-pro",
   "or_name": "DeepSeek: DeepSeek V4 Pro 0423",
-  "price_in_per_m": 0.559502,
-  "price_out_per_m": 1.5533,
+  "price_in_per_m": 0.888188,
+  "price_out_per_m": 1.5082,
   "vision": false,
   "context_length": 1048576,
   "arena_rank": 54,
@@ -1570,8 +1570,8 @@
  {
   "or_id": "qwen/qwen3.5-397b-a17b",
   "or_name": "Qwen: Qwen3.5 397B A17B",
-  "price_in_per_m": 0.6,
-  "price_out_per_m": 3.6,
+  "price_in_per_m": 0.45,
+  "price_out_per_m": 3.0,
   "vision": true,
   "context_length": 262144,
   "arena_rank": 89,
@@ -1904,8 +1904,8 @@
  {
   "or_id": "reflection/beam-1.0-501b-a23b",
   "or_name": "Reflection: Beam 1.0 501B A23B",
-  "price_in_per_m": 0.3,
-  "price_out_per_m": 1.0,
+  "price_in_per_m": 0.125,
+  "price_out_per_m": 0.4,
   "vision": false,
   "context_length": 1048576,
   "arena_rank": 116,
@@ -1956,8 +1956,8 @@
  {
   "or_id": "qwen/qwen3-vl-235b-a22b-instruct",
   "or_name": "Qwen: Qwen3 VL 235B A22B Instruct",
-  "price_in_per_m": 0.2,
-  "price_out_per_m": 0.88,
+  "price_in_per_m": 0.21,
+  "price_out_per_m": 1.9,
   "vision": true,
   "context_length": 262144,
   "arena_rank": 122,
@@ -2087,7 +2087,7 @@
  {
   "or_id": "qwen/qwen3-next-80b-a3b-instruct",
   "or_name": "Qwen: Qwen3 Next 80B A3B Instruct",
-  "price_in_per_m": 0.09,
+  "price_in_per_m": 0.1,
   "price_out_per_m": 1.1,
   "vision": false,
   "context_length": 262144,
@@ -2515,8 +2515,8 @@
  {
   "or_id": "qwen/qwen3.5-35b-a3b",
   "or_name": "Qwen: Qwen3.5-35B-A3B",
-  "price_in_per_m": 0.15,
-  "price_out_per_m": 1.0,
+  "price_in_per_m": 0.065,
+  "price_out_per_m": 0.75,
   "vision": true,
   "context_length": 262144,
   "arena_rank": 173,

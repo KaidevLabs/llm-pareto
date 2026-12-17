@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T08:25:51Z",
+ "fetched_at": "2026-12-17T08:24:10Z",
  "sources": {
   "arena": {
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -12,13 +12,13 @@
   },
   "openrouter": {
    "url": "https://openrouter.ai/api/v1/models",
-   "models": 357
+   "models": 356
   }
  },
  "join": {
   "combined": 148,
   "unmatched_arena": 236,
-  "unmatched_openrouter": 209,
+  "unmatched_openrouter": 208,
   "by_method": {
    "exact": 148,
    "prefix-variant": 9,
@@ -90,29 +90,31 @@
    "model_page": "https://openrouter.ai/{or_id}"
   },
   "models": 148,
-  "endpoints": 837,
+  "endpoints": 849,
   "stats": {
    "models_with_stats": 146,
-   "endpoints_with_stats": 777
+   "endpoints_with_stats": 779
   },
-  "joined_page_endpoints": 800,
-  "page_endpoints_unjoined": 110,
+  "joined_page_endpoints": 810,
+  "page_endpoints_unjoined": 112,
   "duplicates_merged": 0,
   "no_api_endpoints": [
    "google/gemini-2.5-pro-preview",
    "openai/gpt-5.2-chat"
   ],
   "page_only_endpoints": [
+   "openai/gpt-6.3-astra: Azure (azure/us)",
    "openai/gpt-6.3-astra: Amazon Bedrock (amazon-bedrock/us-east-1)",
+   "openai/gpt-6.3-astra: Azure (azure/eu)",
    "google/gemini-4-carbon: Google (google-vertex/eu)",
    "google/gemini-4-carbon: Google (google-vertex/us)",
    "google/gemini-4-argon: Google (google-vertex/us)",
    "google/gemini-4-neon: Google (google-vertex/us)",
    "google/gemini-4-neon: Google (google-vertex/eu)",
-   "anthropic/claude-opus-5.5: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "anthropic/claude-opus-5.5: Azure (azure/us)",
    "anthropic/claude-opus-5.5: Google (google-vertex/us)",
    "anthropic/claude-opus-5.5: Google (google-vertex/europe)",
+   "anthropic/claude-opus-5.5: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "anthropic/claude-fable-5.1: Amazon Bedrock (amazon-bedrock)",
    "anthropic/claude-fable-5.1: Google (google-vertex/us)",
    "google/gemini-4-hydrogen: Google (google-vertex/eu)",
@@ -214,7 +216,7 @@
    "meta-llama/llama-3.3-70b-instruct: Google (google-vertex)",
    "mistralai/ministral-8b-2512: Mistral (mistral/eu)"
   ],
-  "join_hit_rate": 0.8791
+  "join_hit_rate": 0.8785
  },
  "schema": {
   "arena_rows": [
@@ -336,6 +338,7 @@
    "stats",
    "status",
    "supported_image_parameters",
+   "supported_parameter_descriptors",
    "supported_parameters",
    "supported_stt_parameters",
    "supported_tts_output_parameters",
