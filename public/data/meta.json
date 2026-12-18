@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T08:24:10Z",
+ "fetched_at": "2026-12-18T08:23:06Z",
  "sources": {
   "arena": {
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -12,13 +12,13 @@
   },
   "openrouter": {
    "url": "https://openrouter.ai/api/v1/models",
-   "models": 356
+   "models": 357
   }
  },
  "join": {
   "combined": 148,
   "unmatched_arena": 236,
-  "unmatched_openrouter": 208,
+  "unmatched_openrouter": 209,
   "by_method": {
    "exact": 148,
    "prefix-variant": 9,
@@ -90,12 +90,12 @@
    "model_page": "https://openrouter.ai/{or_id}"
   },
   "models": 148,
-  "endpoints": 849,
+  "endpoints": 852,
   "stats": {
    "models_with_stats": 146,
-   "endpoints_with_stats": 779
+   "endpoints_with_stats": 788
   },
-  "joined_page_endpoints": 810,
+  "joined_page_endpoints": 813,
   "page_endpoints_unjoined": 112,
   "duplicates_merged": 0,
   "no_api_endpoints": [
@@ -111,10 +111,10 @@
    "google/gemini-4-argon: Google (google-vertex/us)",
    "google/gemini-4-neon: Google (google-vertex/us)",
    "google/gemini-4-neon: Google (google-vertex/eu)",
+   "anthropic/claude-opus-5.5: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "anthropic/claude-opus-5.5: Azure (azure/us)",
    "anthropic/claude-opus-5.5: Google (google-vertex/us)",
    "anthropic/claude-opus-5.5: Google (google-vertex/europe)",
-   "anthropic/claude-opus-5.5: Amazon Bedrock (amazon-bedrock/us-east-1)",
    "anthropic/claude-fable-5.1: Amazon Bedrock (amazon-bedrock)",
    "anthropic/claude-fable-5.1: Google (google-vertex/us)",
    "google/gemini-4-hydrogen: Google (google-vertex/eu)",
@@ -216,7 +216,7 @@
    "meta-llama/llama-3.3-70b-instruct: Google (google-vertex)",
    "mistralai/ministral-8b-2512: Mistral (mistral/eu)"
   ],
-  "join_hit_rate": 0.8785
+  "join_hit_rate": 0.8789
  },
  "schema": {
   "arena_rows": [
