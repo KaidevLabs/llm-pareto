@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T08:21:35Z",
+ "fetched_at": "2026-12-20T08:22:16Z",
  "sources": {
   "arena": {
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -93,8 +93,8 @@
   "models": 146,
   "endpoints": 850,
   "stats": {
-   "models_with_stats": 144,
-   "endpoints_with_stats": 774
+   "models_with_stats": 143,
+   "endpoints_with_stats": 770
   },
   "joined_page_endpoints": 810,
   "page_endpoints_unjoined": 113,

@@ -94,7 +94,7 @@
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "org": "deepseek",
   "price_in_per_m": 0.034,
-  "price_out_per_m": 0.75,
+  "price_out_per_m": 0.6,
   "vision": true,
   "context_length": 1048576
  },
@@ -597,8 +597,8 @@
   "id": "deepseek/deepseek-v4.1-flash-1017",
   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "org": "deepseek",
-  "price_in_per_m": 0.1,
-  "price_out_per_m": 0.4,
+  "price_in_per_m": 0.098,
+  "price_out_per_m": 0.294,
   "vision": true,
   "context_length": 1048576
  },
@@ -1650,8 +1650,8 @@
   "id": "qwen/qwen3.6-35b-a3b",
   "name": "Qwen: Qwen3.6 35B A3B",
   "org": "qwen",
-  "price_in_per_m": 0.12,
-  "price_out_per_m": 0.9,
+  "price_in_per_m": 0.117,
+  "price_out_per_m": 0.878,
   "vision": true,
   "context_length": 262144
  },
@@ -1929,8 +1929,8 @@
   "id": "qwen/qwen3.5-9b",
   "name": "Qwen: Qwen3.5-9B",
   "org": "qwen",
-  "price_in_per_m": 0.085,
-  "price_out_per_m": 0.125,
+  "price_in_per_m": 0.043,
+  "price_out_per_m": 0.063,
   "vision": true,
   "context_length": 262144
  },
@@ -2127,8 +2127,8 @@
   "id": "moonshotai/kimi-k2.5",
   "name": "MoonshotAI: Kimi K2.5",
   "org": "moonshotai",
-  "price_in_per_m": 0.5,
-  "price_out_per_m": 2.5,
+  "price_in_per_m": 0.6,
+  "price_out_per_m": 3.0,
   "vision": true,
   "context_length": 262144
  },
@@ -2848,7 +2848,7 @@
   "name": "Google: Gemma 3 27B",
   "org": "google",
   "price_in_per_m": 0.08,
-  "price_out_per_m": 0.16,
+  "price_out_per_m": 0.45,
   "vision": true,
   "context_length": 131072
  },
