@@ -632,8 +632,8 @@
  {
   "or_id": "z-ai/glm-5.3",
   "or_name": "Z.ai: GLM 5.3",
-  "price_in_per_m": 0.45,
-  "price_out_per_m": 2.0,
+  "price_in_per_m": 0.0774,
+  "price_out_per_m": 1.554,
   "vision": false,
   "context_length": 1048576,
   "arena_rank": 30,
@@ -759,8 +759,8 @@
  {
   "or_id": "z-ai/glm-5.2",
   "or_name": "Z.ai: GLM 5.2",
-  "price_in_per_m": 0.62,
-  "price_out_per_m": 2.42,
+  "price_in_per_m": 0.065,
+  "price_out_per_m": 5.2,
   "vision": false,
   "context_length": 1048576,
   "arena_rank": 37,
@@ -1137,8 +1137,8 @@
  {
   "or_id": "deepseek/deepseek-v4-pro",
   "or_name": "DeepSeek: DeepSeek V4 Pro 0423",
-  "price_in_per_m": 0.89,
-  "price_out_per_m": 1.5069,
+  "price_in_per_m": 0.9,
+  "price_out_per_m": 1.7,
   "vision": false,
   "context_length": 1048576,
   "arena_rank": 58,
