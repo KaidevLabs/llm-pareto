@@ -279,8 +279,8 @@
  {
   "or_id": "google/gemini-3.8-flash",
   "or_name": "Google: Gemini 3.8 Flash",
-  "price_in_per_m": 0.825,
-  "price_out_per_m": 4.125,
+  "price_in_per_m": 1.65,
+  "price_out_per_m": 8.25,
   "vision": true,
   "context_length": 1048576,
   "arena_rank": 13,
@@ -380,8 +380,8 @@
  {
   "or_id": "google/gemini-3.7-flash",
   "or_name": "Google: Gemini 3.7 Flash",
-  "price_in_per_m": 0.75,
-  "price_out_per_m": 3.75,
+  "price_in_per_m": 1.5,
+  "price_out_per_m": 7.5,
   "vision": true,
   "context_length": 1048576,
   "arena_rank": 18,
@@ -532,8 +532,8 @@
  {
   "or_id": "google/gemini-3.6-flash",
   "or_name": "Google: Gemini 3.6 Flash",
-  "price_in_per_m": 0.75,
-  "price_out_per_m": 3.75,
+  "price_in_per_m": 1.5,
+  "price_out_per_m": 7.5,
   "vision": true,
   "context_length": 1048576,
   "arena_rank": 25,
@@ -2006,8 +2006,8 @@
  {
   "or_id": "reflection/beam-1.0-501b-a23b",
   "or_name": "Reflection: Beam 1.0 501B A23B",
-  "price_in_per_m": 0.125,
-  "price_out_per_m": 0.4,
+  "price_in_per_m": 0.26,
+  "price_out_per_m": 1.0,
   "vision": false,
   "context_length": 1048576,
   "arena_rank": 120,
@@ -2315,8 +2315,8 @@
  {
   "or_id": "qwen/qwen3.5-27b",
   "or_name": "Qwen: Qwen3.5-27B",
-  "price_in_per_m": 0.26,
-  "price_out_per_m": 2.6,
+  "price_in_per_m": 0.195,
+  "price_out_per_m": 1.56,
   "vision": true,
   "context_length": 262144,
   "arena_rank": 156,
@@ -3696,31 +3696,6 @@
   "match_ratio": null
  },
  {
-  "or_id": "microsoft/phi-4",
-  "or_name": "Microsoft: Phi 4",
-  "price_in_per_m": 0.07,
-  "price_out_per_m": 0.14,
-  "vision": false,
-  "context_length": 16384,
-  "arena_rank": 335,
-  "arena_elo": 1216.7194259533917,
-  "arena_elo_upper": 1221.3086576722228,
-  "arena_elo_lower": 1212.1301942345606,
-  "arena_votes": 24126,
-  "arena_org": "Microsoft",
-  "arena_license": "MIT",
-  "arena_model": "phi-4",
-  "arena_variants": [
-   "phi-4"
-  ],
-  "arena_context_length": null,
-  "arena_model_url": null,
-  "arena_price_in_per_m": null,
-  "arena_price_out_per_m": null,
-  "match_method": "exact",
-  "match_ratio": null
- },
- {
   "or_id": "mistralai/ministral-8b-2512",
   "or_name": "Mistral: Ministral 3 8B 2512",
   "price_in_per_m": 0.15,
@@ -3748,8 +3723,8 @@
  {
   "or_id": "meta-llama/llama-3.1-8b-instruct",
   "or_name": "Meta: Llama 3.1 8B Instruct",
-  "price_in_per_m": 0.02,
-  "price_out_per_m": 0.04,
+  "price_in_per_m": 0.05,
+  "price_out_per_m": 0.08,
   "vision": false,
   "context_length": 131072,
   "arena_rank": 348,

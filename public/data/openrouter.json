@@ -165,8 +165,8 @@
   "id": "deepseek/deepseek-v4.1-flash-1214",
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
   "org": "deepseek",
-  "price_in_per_m": 0.3,
-  "price_out_per_m": 1.2,
+  "price_in_per_m": 0.03,
+  "price_out_per_m": 0.12,
   "vision": true,
   "context_length": 1048576
  },
@@ -250,6 +250,15 @@
   "price_out_per_m": 4.4,
   "vision": true,
   "context_length": 1048576
+ },
+ {
+  "id": "z-ai/glm-5.4:tee",
+  "name": "Z.ai: GLM 5.4 (TEE)",
+  "org": "z-ai",
+  "price_in_per_m": 1.4,
+  "price_out_per_m": 4.4,
+  "vision": true,
+  "context_length": 262144
  },
  {
   "id": "amazon/ergo-1.0",
@@ -723,8 +732,8 @@
   "id": "reflection/beam-1.0-501b-a23b",
   "name": "Reflection: Beam 1.0 501B A23B",
   "org": "reflection",
-  "price_in_per_m": 0.125,
-  "price_out_per_m": 0.4,
+  "price_in_per_m": 0.26,
+  "price_out_per_m": 1.0,
   "vision": false,
   "context_length": 1048576
  },
@@ -1083,8 +1092,8 @@
   "id": "deepseek/deepseek-v4.1-flash",
   "name": "DeepSeek: DeepSeek V4.1 Flash",
   "org": "deepseek",
-  "price_in_per_m": 0.05,
-  "price_out_per_m": 0.24,
+  "price_in_per_m": 0.13,
+  "price_out_per_m": 0.59,
   "vision": true,
   "context_length": 1048576
  },
@@ -1128,8 +1137,8 @@
   "id": "google/gemini-3.8-flash",
   "name": "Google: Gemini 3.8 Flash",
   "org": "google",
-  "price_in_per_m": 0.825,
-  "price_out_per_m": 4.125,
+  "price_in_per_m": 1.65,
+  "price_out_per_m": 8.25,
   "vision": true,
   "context_length": 1048576
  },
@@ -1263,8 +1272,8 @@
   "id": "google/gemini-3.7-flash",
   "name": "Google: Gemini 3.7 Flash",
   "org": "google",
-  "price_in_per_m": 0.75,
-  "price_out_per_m": 3.75,
+  "price_in_per_m": 1.5,
+  "price_out_per_m": 7.5,
   "vision": true,
   "context_length": 1048576
  },
@@ -1389,8 +1398,8 @@
   "id": "google/gemini-3.6-flash",
   "name": "Google: Gemini 3.6 Flash",
   "org": "google",
-  "price_in_per_m": 0.75,
-  "price_out_per_m": 3.75,
+  "price_in_per_m": 1.5,
+  "price_out_per_m": 7.5,
   "vision": true,
   "context_length": 1048576
  },
@@ -1740,7 +1749,7 @@
   "id": "qwen/qwen3.6-27b",
   "name": "Qwen: Qwen3.6 27B",
   "org": "qwen",
-  "price_in_per_m": 0.45,
+  "price_in_per_m": 0.32,
   "price_out_per_m": 3.2,
   "vision": true,
   "context_length": 262144
@@ -1866,8 +1875,8 @@
   "id": "google/gemma-4-31b-it",
   "name": "Google: Gemma 4 31B",
   "org": "google",
-  "price_in_per_m": 0.076,
-  "price_out_per_m": 0.127,
+  "price_in_per_m": 0.059,
+  "price_out_per_m": 0.098,
   "vision": true,
   "context_length": 262144
  },
@@ -2055,8 +2064,8 @@
   "id": "qwen/qwen3.5-27b",
   "name": "Qwen: Qwen3.5-27B",
   "org": "qwen",
-  "price_in_per_m": 0.26,
-  "price_out_per_m": 2.6,
+  "price_in_per_m": 0.195,
+  "price_out_per_m": 1.56,
   "vision": true,
   "context_length": 262144
  },
@@ -2442,8 +2451,8 @@
   "id": "openai/gpt-oss-safeguard-20b",
   "name": "OpenAI: gpt-oss-safeguard-20b",
   "org": "openai",
-  "price_in_per_m": 0.17,
-  "price_out_per_m": 0.36,
+  "price_in_per_m": 0.07,
+  "price_out_per_m": 0.2,
   "vision": false,
   "context_length": 131072
  },
@@ -2644,15 +2653,6 @@
   "price_out_per_m": 75.0,
   "vision": true,
   "context_length": 200000
- },
- {
-  "id": "mistralai/codestral-2508",
-  "name": "Mistral: Codestral 2508",
-  "org": "mistralai",
-  "price_in_per_m": 0.3,
-  "price_out_per_m": 0.9,
-  "vision": false,
-  "context_length": 256000
  },
  {
   "id": "qwen/qwen3-coder-30b-a3b-instruct",
@@ -3006,15 +3006,6 @@
   "context_length": 127072
  },
  {
-  "id": "microsoft/phi-4",
-  "name": "Microsoft: Phi 4",
-  "org": "microsoft",
-  "price_in_per_m": 0.07,
-  "price_out_per_m": 0.14,
-  "vision": false,
-  "context_length": 16384
- },
- {
   "id": "deepseek/deepseek-chat",
   "name": "DeepSeek: DeepSeek V3",
   "org": "deepseek",
@@ -3162,8 +3153,8 @@
   "id": "meta-llama/llama-3.1-8b-instruct",
   "name": "Meta: Llama 3.1 8B Instruct",
   "org": "meta-llama",
-  "price_in_per_m": 0.02,
-  "price_out_per_m": 0.04,
+  "price_in_per_m": 0.05,
+  "price_out_per_m": 0.08,
   "vision": false,
   "context_length": 131072
  },

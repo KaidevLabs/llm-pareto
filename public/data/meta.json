@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T08:24:18Z",
+ "fetched_at": "2027-01-01T08:24:11Z",
  "sources": {
   "arena": {
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -12,15 +12,15 @@
   },
   "openrouter": {
    "url": "https://openrouter.ai/api/v1/models",
-   "models": 369
+   "models": 368
   }
  },
  "join": {
-  "combined": 150,
-  "unmatched_arena": 239,
+  "combined": 149,
+  "unmatched_arena": 240,
   "unmatched_openrouter": 219,
   "by_method": {
-   "exact": 148,
+   "exact": 147,
    "prefix-variant": 9,
    "prefix-base": 32,
    "override": 1,
@@ -88,13 +88,13 @@
    "endpoints_api": "https://openrouter.ai/api/v1/models/{or_id}/endpoints",
    "model_page": "https://openrouter.ai/{or_id}"
   },
-  "models": 150,
-  "endpoints": 877,
+  "models": 149,
+  "endpoints": 879,
   "stats": {
-   "models_with_stats": 149,
-   "endpoints_with_stats": 806
+   "models_with_stats": 148,
+   "endpoints_with_stats": 792
   },
-  "joined_page_endpoints": 851,
+  "joined_page_endpoints": 853,
   "page_endpoints_unjoined": 130,
   "duplicates_merged": 0,
   "no_api_endpoints": [
@@ -232,7 +232,7 @@
    "meta-llama/llama-3.3-70b-instruct: Google (google-vertex)",
    "mistralai/ministral-8b-2512: Mistral (mistral/eu)"
   ],
-  "join_hit_rate": 0.8675
+  "join_hit_rate": 0.8678
  },
  "schema": {
   "arena_rows": [
