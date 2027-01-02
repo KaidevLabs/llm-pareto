@@ -911,8 +911,8 @@
  {
   "or_id": "z-ai/glm-5.1",
   "or_name": "Z.ai: GLM 5.1",
-  "price_in_per_m": 1.95,
-  "price_out_per_m": 6.2,
+  "price_in_per_m": 1.19,
+  "price_out_per_m": 3.74,
   "vision": false,
   "context_length": 204800,
   "arena_rank": 46,
@@ -2417,8 +2417,8 @@
  {
   "or_id": "mistralai/mistral-5-flash",
   "or_name": "Mistral: Mistral 5 Flash",
-  "price_in_per_m": 0.084,
-  "price_out_per_m": 0.24,
+  "price_in_per_m": 0.168,
+  "price_out_per_m": 0.48,
   "vision": true,
   "context_length": 1048576,
   "arena_rank": 167,
@@ -2919,8 +2919,8 @@
  {
   "or_id": "mistralai/mistral-5-nano",
   "or_name": "Mistral: Mistral 5 Nano",
-  "price_in_per_m": 0.042,
-  "price_out_per_m": 0.12,
+  "price_in_per_m": 0.084,
+  "price_out_per_m": 0.24,
   "vision": true,
   "context_length": 1048576,
   "arena_rank": 218,
